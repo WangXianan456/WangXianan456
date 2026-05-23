@@ -13,7 +13,7 @@
 
 ### 🛠️ 技术栈 (Tech Stack)
 
-- **编程语言 (Languages):** `Python` (最爱) | `Java` (基石) | `Go` (探索中) | `Shell` | `TypeScript`
+- **编程语言 (Languages):** `Python` (最爱) | `Java` (基石) | `Go` (探索中) | `Scala`  | `Shell` | `TypeScript`
 - **大数据生态 (Big Data):** `Hadoop` | `Flink` | `Kafka` | `Hive` | `Spark`
 - **数据库与缓存 (Databases):** `MySQL` | `Redis` | `HDFS` | `MongoDB`
 - **容器与工具 (DevOps & Tools):** `Docker` | `Linux` | `Git` | `VMware` | `k8s` 
